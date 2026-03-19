@@ -4,7 +4,9 @@ public class TodoService
 {
     private List<TodoItem> _items = new List<TodoItem>();
 
-    public event EventHandler ItemAdded;
+#pragma warning disable CS0067
+    public event EventHandler? ItemAdded;
+#pragma warning restore CS0067
 
     public async Task<bool> SaveAsync()
     {
