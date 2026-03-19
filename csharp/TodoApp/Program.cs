@@ -2,7 +2,9 @@ namespace TodoApp;
 
 class Program
 {
+#pragma warning disable CS0414
     private static string _version = "1.0.0";
+#pragma warning restore CS0414
 
     static void Main(string[] args)
     {
